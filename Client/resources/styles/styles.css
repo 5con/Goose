@@ -1,0 +1,128 @@
+/**
+ * GooseSecurity – Global styles
+ * Separation: layout, navbar offset, hero/carousel, and section spacing.
+ */
+
+/* Light blue page background */
+html,
+body {
+    background-color: #c5dff7;
+    min-height: 100%;
+}
+
+body {
+    padding-top: 56px;
+}
+
+/* Gold boxes: cards and content sections */
+.card {
+    background-color: #fff;
+    border-color: #fff;
+    border-width: 2px;
+}
+
+.card .card-text,
+.card .text-muted {
+    color: #1a1a1a !important;
+}
+
+section.bg-light {
+    background-color: #fff !important;
+    border: 2px solid #c5dff7;
+}
+
+section.bg-light .text-muted {
+    color: #1a1a1a !important;
+}
+
+/* Navbar logo (top left) – larger */
+.navbar-logo {
+    height: 56px;
+    width: auto;
+}
+
+/* Hero image: full-width; ~10% larger than previous, pushed down slightly */
+.hero-image {
+    position: relative;
+    line-height: 0;
+    min-height: 246px;
+    max-height: 62vh;
+    margin-top: 1.5rem;
+    background-color: #a8d0e6;
+    overflow: hidden;
+}
+
+.hero-image .hero-img {
+    width: 100%;
+    height: auto;
+    min-height: 246px;
+    max-height: 62vh;
+    display: block;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+/* Title and subtitle centered across the hero (overlaid on image) */
+.hero-caption {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem 2rem;
+    background: rgba(0, 0, 0, 0.4);
+    color: #fff;
+    text-align: center;
+}
+
+.hero-title {
+    margin: 0 0 0.25rem 0;
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    margin: 0;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    opacity: 0.95;
+}
+
+/* Active nav link (Bootstrap 5: use .active on nav-link for highlight) */
+.navbar-dark .navbar-nav .nav-link.active {
+    color: #fff !important;
+}
+
+/* Optional: smooth scroll for anchor links */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Contact page: person icon placeholder */
+.contact-avatar {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto;
+    background-color: #e9ecef;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    color: #6c757d;
+}
+
+/* Contact card: hover = selected/lifted appearance */
+.contact-card {
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.contact-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Q&A page: accordion body text readable on light background */
+#qa-accordion-container .accordion-body {
+    color: #1a1a1a;
+}
